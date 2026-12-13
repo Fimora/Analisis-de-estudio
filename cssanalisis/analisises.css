@@ -1,0 +1,23 @@
+ul{
+    display: flex;
+    list-style: none;    
+}
+
+li{
+    margin-right: 21px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    margin-bottom: 13px;
+}
+
+textarea, input{
+    align-self: flex-start;
+    resize: none;
+    margin-bottom: 21px;
+}
