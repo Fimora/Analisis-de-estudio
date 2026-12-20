@@ -21,3 +21,8 @@ textarea, input{
     resize: none;
     margin-bottom: 21px;
 }
+
+.campo{
+    width: 420px;
+    box-sizing: border-box;
+}

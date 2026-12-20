@@ -7,6 +7,7 @@
     <meta name="author" content="Oscar Mora">
     <link rel="stylesheet" href="cssanalisis/analisises.css">
     <title>Análisis de estudio</title>
+    <script src="jsanalisis/analisis.js" defer></script>
 </head>
 <body>
     
@@ -28,26 +29,25 @@
 
         <form id="formulario-tuspalabras">
             <label for="asignatura">Asignatura</label>
-            <textarea id="asignatura" rows="1" cols="55"></textarea>
+            <input type="text" id="asignatura" class="campo"> 
 
             <label for="tema">Tema</label>
-            <textarea id="tema" rows="1" cols="55"></textarea> 
+            <input type="text" id="tema" class="campo">
 
             <label for="titulo">Título</label>
-            <textarea id="titulo" rows="1" cols="55"></textarea>
+            <input type="text" id="titulo" class="campo">
 
             <label for="tuspalabras">Escribe el concepto o párrafo con tus palabras</label>
-            <textarea id="tuspalabras" rows="13" cols="55"></textarea>
+            <textarea id="tuspalabras" class="campo"rows="13"></textarea>
 
             <label for="tupregunta">Escribe una pregunta sobre el concepto o párrafo.</label>
-            <textarea id="tupregunta" rows="1" cols="55"></textarea>
+            <textarea id="tupregunta" class="campo" rows="3"></textarea>
 
             <label >Escribe tres opciones de respuesta. En la primera, la correcta.</label>
-            <textarea id="tuopciona" rows="1" cols="55"></textarea>
-            <textarea id="tuopcionb" rows="1" cols="55"></textarea>
-            <textarea id="tuopcionc" rows="1" cols="55"></textarea>
-
-
+            <input type="text"id="tuopciona" class="campo"> 
+            <input type="text" id="tuopcionb" class="campo"> 
+            <input type="text" id="tuopcionc" class="campo">
+            <button type="submit" class="campo">Guardar</button>
         </form>
 
     </main>
