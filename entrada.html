@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Control estadístico para el análisis del aprendizaje">
+    <meta name="description" content="Entrada de las fichas para el repaso de los conceptos o párrafos">
     <meta name="author" content="Oscar Mora">
     <link rel="stylesheet" href="cssanalisis/analisises.css">
     <title>Análisis de estudio</title>
@@ -13,21 +13,29 @@
     
     <header>
         <h1>Análisisde estudio</h1>
-        <nav>
+        <!--nav>
             <ul>
-                <li>Inicio</li>
-                <li>Acerca de</li>
-                <li>Contacto</li>
+                <li>&#9208;&#xFE0E;</li>
+                <li>&#9654;&#xFE0E;</li>
+                <li>&#9209;&#xFE0E;</li>
                 <li>Ayuda</li>
                 <li>Otras opciones y añadir enlaces</li>
             </ul>
-        </nav>
+        </nav-->
+        <div id="botonera">
+            <button id="btn-pausa" class="panel">&#9208;&#xFE0E;</button>
+            <button id="btn-empezar" class="panel">&#9654;&#xFE0E;</button>
+            <button id="btn-parar" class="panel">&#9209;&#xFE0E;</button>            
+        </div>
+        <label for="linea-tiempo">Tiempo</label>
+        <progress id="linea-tiempo" value="50" max="60">10</progress>
     </header>
 
     <main>
-        <h2>Con tus palabras</h2>
+        <!--h2>Con tus palabras</h2-->
 
-        <form id="formulario-tuspalabras">
+        <form id="formulario-tuspalabras">            
+
             <label for="asignatura">Asignatura</label>
             <input type="text" id="asignatura" class="campo"> 
 
@@ -43,12 +51,45 @@
             <label for="tupregunta">Escribe una pregunta sobre el concepto o párrafo.</label>
             <textarea id="tupregunta" class="campo" rows="3"></textarea>
 
-            <label >Escribe tres opciones de respuesta. En la primera, la correcta.</label>
+            <label>Escribe tres opciones de respuesta. En la primera, la correcta.</label>            
             <input type="text"id="tuopciona" class="campo"> 
             <input type="text" id="tuopcionb" class="campo"> 
             <input type="text" id="tuopcionc" class="campo">
+            
             <button type="submit" class="campo">Guardar</button>
         </form>
+
+        <dialog id="energia-motivacion">
+            <div class="dialogo-cont">
+                <div class="opcion-estado">
+                    <span id="ind-pausa">Pausa</span><span id="ind-empezar">Empezar</span><span id="ind-parar">Parar </span>
+                </div>
+                <h3>Selecciona tu estado inicial</h3>
+                <p>Energía</p>
+                
+                <div class="opcion-estado">
+                    <label for="energiab">&#9601;</label>
+                    <input type="radio" id="energiab" name="energia" value="0" checked  form="formulario-tuspalabras">
+                    <label for="energiam">&#9604;</label>
+                    <input type="radio" id="energiam" name="energia" value="1" form="formulario-tuspalabras">
+                    <label for="energiaa">&#9608;</label>
+                    <input type="radio" id="energiaa" name="energia" value="2" form="formulario-tuspalabras">
+                </div>
+                <p>Motivación</p>
+                <div class="opcion-estado">
+                    <label for="motivacionb">&#9601;</label>
+                    <input type="radio" id="motivacionb" name="motivacion" value="0" checked form="formulario-tuspalabras">
+                    <label for="motivacionm">&#9604;</label>
+                    <input type="radio" id="motivacionm" name="motivacion" value="1" form="formulario-tuspalabras">
+                    <label for="motivaciona">&#9608;</label>
+                    <input type="radio" id="motivaciona" name="motivacion" value="2" form="formulario-tuspalabras">
+                </div>
+                <button type="button" id="cerrar-dialogo" style="display: block">Aceptar</button>
+                <label for="estado-fase">Estado</label>
+                <textarea id="estado-fase" name="estado-fase" form="formulario-tuspalabras"></textarea>
+            </div>
+        </dialog>
+
 
     </main>
 

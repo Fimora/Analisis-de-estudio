@@ -1,3 +1,12 @@
+header , .dialogo-cont{
+    display: flex;
+    flex-direction: column;
+}
+
+div {
+    margin-bottom: 13px;
+}
+
 ul{
     display: flex;
     list-style: none;    
@@ -12,7 +21,7 @@ form{
     flex-direction: column;
 }
 
-label{
+label {
     margin-bottom: 13px;
 }
 
@@ -22,7 +31,34 @@ textarea, input{
     margin-bottom: 21px;
 }
 
+span{
+    margin-right: 21px;
+    color: #0f0;
+}
+
 .campo{
     width: 420px;
     box-sizing: border-box;
 }
+
+.panel{
+    aspect-ratio: 2/1;
+
+    button{
+    color: #fff;
+    background-color: #0f0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px 5px;            
+    }
+}
+
+.tuspalabras{
+    height: 13lh;
+}
+
+
+
+
+
